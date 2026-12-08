@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local vault data, transfer files and audit output
+*.1pux
+*.1pif
+*.sqlite*
+*.zip
+*.json
+*.csv
+*.tsv
+.env
+.env.*
+.audit*/
+audit-*/
